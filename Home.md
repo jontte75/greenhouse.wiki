@@ -1,4 +1,4 @@
-# Welcome to the greenhouse wiki!
+# Welcome to the greenhouse wiki! :construction_worker:
 This wiki will describe the greenhouse project, backgrounds and issues encountered during the project.
 
 This project is an ongoing project...
