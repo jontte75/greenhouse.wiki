@@ -10,4 +10,4 @@ The ESP8266 had some issues during the latter part of summer, and lost Wifi conn
 
 ## Future (and near future)
 Since the Arduino Pro Mini has a limited set of headers (and memory), next is to replace it with a mega 2560.
-Since there was quite much stability issues with the ESP8266 used (esp-05), will now try with "mini pc", so that arduino just handles collecting of data and controlling stuff. The mini-pc will ask data from arduino and send it to thingspeak. This will hopefully also make the arduino code abit clearer.
+Since there was quite much stability issues with the ESP8266 used (esp-05), will now try with single-board computer(ABC, eg. Raspberry Pi), so that arduino just handles collecting of data and controlling stuff. The SBC will ask data from arduino and send it to thingspeak. This will hopefully also make the arduino code abit clearer.
