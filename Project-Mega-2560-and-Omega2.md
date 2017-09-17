@@ -37,4 +37,4 @@ Here is the PCB with Omega2 and LM317 providing 3.3v:
 
 The gadget inside it's box (I used what I found at home, has worked fine for many summers now):
 
-![The gadget](https://raw.githubusercontent.com/wiki/jontte75/greenhouse/https://raw.githubusercontent.com/wiki/jontte75/greenhouse/IMG_20160602_152226.jpg)
+![The gadget](https://raw.githubusercontent.com/wiki/jontte75/greenhouse/IMG_20170811_204444.jpg)
