@@ -1,1 +1,30 @@
-# idea
+# The idea
+The main idea with this renewal is to learn new things and make the project more stable.
+The Mega 2560 has far more pin's to be used, and having a SBC to handle "internet" things and steering from outside, makes Arduino code hopefully more clear and "simple". I chose to use Omega2 as SBC. Why not Raspberry or Orange Pi? Well I wanted to try something different, and there was a nice project on Kickstarter :smile:
+Yes the Omega2 has limited amount of memory and storage, but in this case it should be enough.
+  
+![Fritzing picture](https://github.com/jontte75/greenhouse/blob/master/greenhouse_bb.png)
+
+## Hardware used
+
+* Arduino Mega 2560 (clone)
+* Onion Omega2 Single Board Computer
+  * 580MHz MIPS CPU
+  * 64MB Memory
+  * 16MB Storage
+  * 15 GPIOs
+  * 1 I2C
+* Different kind of sensors
+  * AM2320 humidity and temp sensor (i2c)
+    * temperature and humidity inside the greenhouse
+  * 2x DS1820 temperature sensors (One Wire)
+    * one for outside temp and one to monitor temp inside the gadget
+  * LDR
+    * is it light or dark (sun is shining or not)
+  * moisture probe (two Nails for now)
+    * is the soil moist enough?
+* servo
+  * powerfull enough to open the window (which in my case is very light)
+
+## The "gadget"
+ 
