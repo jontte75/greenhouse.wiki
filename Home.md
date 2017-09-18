@@ -7,8 +7,8 @@ I had just become friend of arduino, when I noticed that we had an issue with ou
 The idea is simple, Arduino monitors inside temperature and humidity. When temperature and/or humidity rises too high (over limits defined with two potentiometers), a servo opens the window (small and light window). For statistical purposes Arduino monitors also light and outside temperature (and temperature inside gadget). There is also added a probe, that measures moist of soil...which could be used for automatic watering...and....  
 
 ## Status 2016
-After running quite successfully whole summer 2016, it is time again for some renewal :nerd_face: 
-The ESP8266 had some issues during the latter part of summer, and lost Wifi connection very often, and required re-boot for data to be updated to Thingspeak.
+Arduino pro mini + ESP8266 combination run quite successfully whole summer 2016! :nerd_face: 
+The ESP8266 had some issues during the latter part of summer, and lost Wifi connection very often, and required re-boot for data to be updated to Thingspeak. Looks like it could not cope with the wifi connection issues.
 
 ## Status 2017
 Since the Arduino Pro Mini has a limited set of headers (and memory), next is to replace it with a mega 2560.
