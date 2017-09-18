@@ -38,3 +38,7 @@ Here is the PCB with Omega2 and LM317 providing 3.3v:
 The gadget inside it's box (I used what I found at home, has worked fine for many summers now):
 
 ![The gadget](https://raw.githubusercontent.com/wiki/jontte75/greenhouse/IMG_20170811_204444.jpg)
+
+## And the project continues
+
+During summer 2017 this setup has proven to be more stable than the previous one. There are some issues with Wifi and Internet connection, mainly because the signal is not strong enough inside the greenhouse (next summer probably a repeater will be installed). There has not been any issues with Omega2, but some issues with Arduino code and the AM2320 (it just freaks out and stops giving real values). The project continues, and there are alot of things Omega2 can do more...
