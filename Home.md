@@ -2,7 +2,8 @@
 This wiki will describe the greenhouse project, backgrounds and issues encountered during the project.
 
 ## Background
-I had just become friend of arduino, when I noticed that we had an issue with our small greenhouse. Because we are at work during day, the window was mostly forgotten to be opened. This caused that the temperature sometimes raised too high during the day, causing troubles. The humidity raised also too high, on not so warm days, causing mold issues. I started to think that it would be nice if I could do something useful with my arduinos...the rest is history :smile:  
+I had just become friend of arduino, when I noticed that we had an issue with our small greenhouse. Because we are at work during day, the window was mostly forgotten to be opened. This caused that the temperature sometimes raised too high during the day, causing troubles. The humidity raised also too high, on not so warm days, causing mold issues. I started to think that it would be nice if I could do something useful with my arduinos...the rest is history :smile:
+The idea is simple, Arduino monitors inside temperature and humidity. When temperature and/or humidity rises too high (over limits defined with two potentiometers), a servo opens the window (small and light window). For statistical purposes Arduino monitors also light and outside temperature (and temperature inside gadget). There is also added a probe, that measures moist of soil...which could be used for automatic watering...and....  
 
 ## Status 2016
 After running quite successfully whole summer 2016, it is time again for some renewal :nerd_face: 
