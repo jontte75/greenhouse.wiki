@@ -1,7 +1,7 @@
 # The idea
 The main idea with this renewal is to learn new things and make the project more stable.
 The Mega 2560 has far more pin's to be used, and having a SBC to handle "internet" things and steering from outside, makes Arduino code hopefully more clear and "simple". I chose to use Omega2 as SBC. Why not Raspberry or Orange Pi? Well I wanted to try something different, and there was a nice project on Kickstarter :smile:
-Yes the Omega2 has limited amount of memory and storage, but in this case it should be enough.
+Yes the Omega2 has limited amount of memory and storage, but in this case it is be enough.
   
 ![Fritzing picture](https://github.com/jontte75/greenhouse/blob/master/greenhouse_bb.png)
 
@@ -25,6 +25,15 @@ Yes the Omega2 has limited amount of memory and storage, but in this case it sho
     * is the soil moist enough?
 * servo
   * powerful enough to open the window (which in my case is very light)
+
+## SW and design
+
+* Arduino handles all measurement and controlling window (and later lights, heating, watering etc.)
+* Omega2 handles the Internet connection (for now sends data to ThingSpeak)
+  * I2C is used to get data from Arduino to Omega2
+* Omega2 could be enhanced to control Arduino; e.g. force watering, control lights etc.  
+
+I2C between Arduino and Omega2 was first tested with simple Arduino code and python script running in Omega2. The actual process handling I2C communication and sending data to ThingSpeak is written with C++.
 
 ## The "gadget"
 Here is the servo, opening the window:'
