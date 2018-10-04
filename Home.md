@@ -14,3 +14,7 @@ The ESP8266 had some issues during the latter part of summer, and lost Wifi conn
 Since the Arduino Pro Mini has a limited set of headers (and memory), next is to replace it with a mega 2560.
 Since there was quite much stability issues with the ESP8266 used (esp-05), will now try with single-board computer(SBC, like Raspberry Pi, Orange Pi or Omega2), so that arduino "just" handles collecting of data and controlling stuff. The SBC will ask data from arduino and send it to ThingSpeak. This will hopefully also make the arduino code abit clearer. The SBC could also be used to control the Arduino.
 [Project Mega2560 and Omega2](https://github.com/jontte75/greenhouse/wiki/Project-Mega-2560-and-Omega2)
+
+## Status 2018
+This project was on hold this summer, because of lack of time :grimacing: 
+But now when it gets colder, new ideas pop up...perhaps time to make the thing more simple...how about orange-pi zero, which has a little more memory, and could run node.js and even nodeRed :nerd_face: 
