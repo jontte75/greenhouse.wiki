@@ -1,7 +1,7 @@
 # The idea
 The main idea with this renewal is to learn new things and make the project more stable.
 The Mega 2560 has far more pin's to be used, and having a SBC to handle "internet" things and steering from outside, makes Arduino code hopefully more clear and "simple". I chose to use Omega2 as SBC. Why not Raspberry or Orange Pi? Well I wanted to try something different, and there was a nice project on Kickstarter :smile:
-Yes the Omega2 has limited amount of memory and storage, but in this case it is be enough.
+Yes the Omega2 has limited amount of memory and storage, but in this case it should be enough.
   
 ![Fritzing picture](https://github.com/jontte75/greenhouse/blob/master/greenhouse_bb.png)
 
@@ -50,4 +50,5 @@ The gadget inside it's box (I used what I found at home, has worked fine for man
 
 ## And the project continues
 
-During summer 2017 this setup has proven to be more stable than the previous one. There are some issues with Wifi and Internet connection, mainly because the signal is not strong enough inside the greenhouse (next summer probably a repeater will be installed). There has not been any issues with Omega2, but some issues with Arduino code and the AM2320 (it just freaks out and stops giving real values). The project continues, and there are alot of things Omega2 can do more...
+During summer 2017 this setup has proven to be more stable than the previous one. There are some issues with Wifi and Internet connection, mainly because the signal is not strong enough inside the greenhouse (next summer probably a repeater will be installed). There has not been any direct issues with Omega2, it has been stable. But some weird issues with i2c connection, could be wiring or some component in logic level shifter is messing around. Also some weird issues with the AM2320 (it just freaks out and stops giving real values). 
+The project continues and evolves, and there are alot of things Omega2 can do more...or perhaps again a different approach :-)
