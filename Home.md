@@ -17,4 +17,5 @@ Since there was quite much stability issues with the ESP8266 used (esp-05), will
 
 ## Status 2018
 This project was on hold this summer, because of lack of time :grimacing: 
-But now when it gets colder, new ideas pop up...perhaps time to make the thing more simple...how about orange-pi zero, which has a little more memory, and could run node.js and even nodeRed :nerd_face: 
+But now when it gets colder, new ideas pop up...perhaps time to make the thing more simple...how about orange-pi zero, which has a little more memory, and could run node.js and even nodeRed :nerd_face:
+[Project Mega 2560 and Orange-pi zero](https://github.com/jontte75/greenhouse/wiki/Project-Mega-2560-and-Orange-pi-zero)
